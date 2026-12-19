@@ -1,0 +1,12 @@
+private/
+
+*.o 
+*.out
+*.exe
+a.out
+/exercises/**/bin/
+/build/
+
+.env
+.DS_Store
+Thumbs.db
